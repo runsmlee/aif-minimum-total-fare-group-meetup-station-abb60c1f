@@ -62,7 +62,7 @@ export function App() {
       <header className="bg-white border-b border-gray-200">
         <div className="max-w-2xl mx-auto px-4 py-6">
           <h1 className="text-2xl font-bold text-gray-900">
-            Meetup Station Finder
+            Meetup Station Calculator
           </h1>
           <p className="mt-2 text-gray-600 text-base">
             Enter each person&apos;s starting station and the fare per stop, then
@@ -128,6 +128,16 @@ export function App() {
             >
               Compute optimal meetup point
             </button>
+
+            <div
+              role="note"
+              aria-label="Example"
+              className="mt-3 p-3 bg-gray-50 rounded-md border border-gray-100 text-xs text-gray-500"
+            >
+              <strong className="text-gray-600">Example:</strong> 3 friends at
+              stations 0, 1, 4 with $2/stop → optimal meetup: Station 1, total
+              cost $16.00
+            </div>
           </div>
 
           {error && (
@@ -228,7 +238,7 @@ export function App() {
       </main>
 
       <footer className="max-w-2xl mx-auto px-4 py-6 text-center text-xs text-gray-400">
-        Meetup Station Finder — optimal group travel planning
+        Meetup Station Calculator — optimal group travel planning
       </footer>
     </div>
   );

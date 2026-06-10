@@ -8,7 +8,7 @@ describe('App', () => {
     render(<App />);
     const heading = screen.getByRole('heading', { level: 1 });
     expect(heading).toBeInTheDocument();
-    expect(heading.textContent).toMatch(/Meetup Station Finder/i);
+    expect(heading.textContent).toMatch(/Meetup Station Calculator/i);
   });
 
   it('has an input for starting stations', () => {
@@ -66,6 +66,16 @@ describe('App', () => {
     render(<App />);
     expect(
       screen.getByText(/enter each person.*starting station.*fare per stop.*compute.*optimal meetup point/i)
+    ).toBeInTheDocument();
+  });
+
+  it('shows a concrete example below the input area', () => {
+    render(<App />);
+    expect(
+      screen.getByRole('note', { name: /example/i })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/stations 0, 1, 4.*\$2\/stop.*station 1.*\$16\.00/i)
     ).toBeInTheDocument();
   });
 });
