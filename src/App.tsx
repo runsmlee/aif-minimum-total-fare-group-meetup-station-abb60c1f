@@ -59,22 +59,17 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900">
-      <header className="bg-white border-b border-gray-200">
-        <div className="max-w-2xl mx-auto px-4 py-6">
+      <main className="max-w-2xl mx-auto px-4 py-8">
+        <section aria-label="Group Meetup Calculator" className="bg-white rounded-lg border border-gray-200 p-6">
           <h1 className="text-2xl font-bold text-gray-900">
-            Meetup Station Calculator
+            Where Should Your Group Meet to Spend the Least on Subway?
           </h1>
           <p className="mt-2 text-gray-600 text-base">
             Enter each person&apos;s starting station and the fare per stop, then
             compute to find the optimal meetup point that minimizes total travel
             cost for your group.
           </p>
-        </div>
-      </header>
-
-      <main className="max-w-2xl mx-auto px-4 py-8">
-        <section aria-label="Input" className="bg-white rounded-lg border border-gray-200 p-6">
-          <div className="space-y-4">
+          <div className="mt-6 space-y-4">
             <div>
               <label
                 htmlFor="stations-input"
@@ -238,7 +233,7 @@ export function App() {
       </main>
 
       <footer className="max-w-2xl mx-auto px-4 py-6 text-center text-xs text-gray-400">
-        Meetup Station Calculator — optimal group travel planning
+        Meetup Station Calculator — minimize group subway fare
       </footer>
     </div>
   );

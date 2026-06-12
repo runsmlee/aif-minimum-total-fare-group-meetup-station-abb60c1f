@@ -4,11 +4,11 @@ import userEvent from '@testing-library/user-event';
 import { App } from '../src/App';
 
 describe('App', () => {
-  it('renders the h1 heading with product name', () => {
+  it('renders the h1 heading with value proposition', () => {
     render(<App />);
     const heading = screen.getByRole('heading', { level: 1 });
     expect(heading).toBeInTheDocument();
-    expect(heading.textContent).toMatch(/Meetup Station Calculator/i);
+    expect(heading.textContent).toMatch(/where.*your group meet.*subway/i);
   });
 
   it('has an input for starting stations', () => {
